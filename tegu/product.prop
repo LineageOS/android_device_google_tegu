@@ -2,6 +2,7 @@
 bluetooth.ble.client.subrate_le_audio_mode_max_subrate.config=2
 bluetooth.ble.client.subrate_le_audio_mode_min_subrate.config=1
 bluetooth.device_id.product_id=16660
+bluetooth.gd.start_timeout=6000
 bluetooth.profile.gmap.enabled=true
 persist.bluetooth.bqr.event_mask=295262
 persist.bluetooth.leaudio.toggle_visible=true
